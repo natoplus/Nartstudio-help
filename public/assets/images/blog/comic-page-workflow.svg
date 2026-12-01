@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">A clear workflow from comic script to readable pages</title>
+  <desc id="description">A stylized comic page with original panels, speech balloons, and layout marks.</desc>
+  <defs>
+    <linearGradient id="background" x1="102" y1="81" x2="1450" y2="861" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211127"/>
+      <stop offset=".52" stop-color="#131019"/>
+      <stop offset="1" stop-color="#08090D"/>
+    </linearGradient>
+    <linearGradient id="panelA" x1="340" y1="257" x2="634" y2="471" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#79456A"/>
+      <stop offset="1" stop-color="#242034"/>
+    </linearGradient>
+    <linearGradient id="panelB" x1="671" y1="252" x2="1016" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39295B"/>
+      <stop offset="1" stop-color="#15131F"/>
+    </linearGradient>
+    <linearGradient id="panelC" x1="354" y1="511" x2="1017" y2="704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3D315C"/>
+      <stop offset="1" stop-color="#16141D"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#FFF" fill-opacity=".14"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1600v900H0z"/>
+  <path d="M0 718c242-108 433-117 573-27 140 90 280 88 419-7 130-89 333-100 608-34v250H0V718Z" fill="#FF4C9A" fill-opacity=".08"/>
+  <g transform="rotate(-4 691 471)">
+    <rect x="289" y="171" width="757" height="573" rx="20" fill="#0C0B10" stroke="#FFF" stroke-opacity=".24" stroke-width="2"/>
+    <path d="M327 209h681v497H327z" fill="#1C1722"/>
+    <path d="M327 209h681v497H327z" fill="url(#dots)"/>
+    <path d="M327 209h302v237H327z" fill="url(#panelA)" stroke="#FFF" stroke-width="7"/>
+    <path d="M629 209h379v237H629z" fill="url(#panelB)" stroke="#FFF" stroke-width="7"/>
+    <path d="M327 446h681v260H327z" fill="url(#panelC)" stroke="#FFF" stroke-width="7"/>
+    <path d="M339 420c52-77 115-126 191-149 37 34 62 83 75 147" fill="#FF70AD" fill-opacity=".4"/>
+    <path d="M353 410c44-52 87-80 131-84 37 27 60 59 75 99M393 365l38 20-4 59m80-93-32 31 50 38" stroke="#FFE3F1" stroke-opacity=".8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M737 405c25-98 81-151 171-159 62 53 89 107 81 163" fill="#A78BFA" fill-opacity=".5"/>
+    <path d="M760 405c35-56 70-89 109-96 30 23 49 56 60 98m22-110 21 41-15 68" stroke="#E7DDFF" stroke-opacity=".8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M355 674c92-108 191-158 298-148 107 10 203 60 290 150" stroke="#FF70AD" stroke-opacity=".7" stroke-width="9"/>
+    <path d="M365 663 417 594l48 35 54-75 64 58 47-49 57 58 52-32 63 59" stroke="#EAE4F2" stroke-opacity=".65" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M351 466h170" stroke="#D9FF70" stroke-width="3" stroke-dasharray="8 8"/>
+    <path d="M1017 248h51m-51 32h34m-34 32h43" stroke="#FF70AD" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="1112" y="253" width="295" height="130" rx="18" fill="#111019" stroke="#FFF" stroke-opacity=".16"/>
+    <text x="1144" y="294" fill="#D9FF70" font-size="14" font-weight="700" letter-spacing="3">PANEL 01</text>
+    <text x="1144" y="328" fill="#FFF" font-size="20" font-weight="700">One clear beat.</text>
+    <text x="1144" y="356" fill="#AAA3B4" font-size="15">Give the reader room to look.</text>
+    <path d="M1102 382 1021 421" stroke="#D9FF70" stroke-width="2" stroke-dasharray="5 6"/>
+    <rect x="164" y="607" width="270" height="101" rx="18" fill="#111019" stroke="#FFF" stroke-opacity=".16"/>
+    <text x="195" y="647" fill="#FF9AC4" font-size="14" font-weight="700" letter-spacing="3">PAGE TURN</text>
+    <text x="195" y="677" fill="#FFF" font-size="18" font-weight="700">Make the reveal land.</text>
+    <path d="M431 625 512 581" stroke="#FF70AD" stroke-width="2" stroke-dasharray="5 6"/>
+  </g>
+</svg>
